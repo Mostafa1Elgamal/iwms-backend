@@ -5,7 +5,7 @@ const jobOrderSchema = new mongoose.Schema({
   dimensions: { height: Number, width: Number },
   materialsUsed: [{
     material: { type: mongoose.Schema.Types.ObjectId, ref: 'Material' },
-    quantity: {Number, required: true},
+    quantity: { type: Number, required: true },
     cutOffUsed: [{ type: mongoose.Schema.Types.ObjectId, ref: 'CutOff'}],
     mainStockDeducted: { type: Number, default: 0}
   }],
