@@ -56,3 +56,12 @@ GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) syntax-c
 - [ ] Integration tests for the main routes against a test database
 - [ ] Request validation and a shared error handler
 - [ ] Deploy a public demo together with the frontend
+
+## Live demo
+
+- Frontend: https://iwms-wheat.vercel.app
+- Backend API: https://iwms-api.vercel.app (health: https://iwms-api.vercel.app/api/health)
+- Hosting: Vercel Hobby (free, no card) for frontend and Express API; MongoDB Atlas free cluster.
+
+
+
